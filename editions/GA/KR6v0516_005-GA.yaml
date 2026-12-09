@@ -8,95 +8,95 @@ body:
   hash: sha256:54e20babdb3fa1bb4184d390a00b145365c726a821e2929d0e34ac39a2036715
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 武林靈隱寺誌卷之三下, id: KR6v0516_GA_3b-juan-start, juan_n: 3b, jhead: 武林靈隱寺誌卷之三下}
-  - {type: 其他, offset: 0, content: 禪祖下, id: KR6v0516_GA_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 4, content: 北宋, id: KR6v0516_GA_3b-mulu-2, level: '2'}
-  - {type: 其他, offset: 4, content: 明教契嵩禪師, id: KR6v0516_GA_3b-mulu-3, level: '3'}
-  - {type: 其他, offset: 219, content: 玄本禪師, id: KR6v0516_GA_3b-mulu-4, level: '3'}
-  - {type: 其他, offset: 297, content: 雪竇重顯禪師, id: KR6v0516_GA_3b-mulu-5, level: '3'}
-  - {type: 其他, offset: 631, content: 本然清覺宗師, id: KR6v0516_GA_3b-mulu-6, level: '3'}
-  - {type: 其他, offset: 725, content: 寂室慧光禪師, id: KR6v0516_GA_3b-mulu-7, level: '3'}
-  - {type: 其他, offset: 821, content: 南宋, id: KR6v0516_GA_3b-mulu-8, level: '2'}
-  - {type: 其他, offset: 821, content: 佛智端裕禪師, id: KR6v0516_GA_3b-mulu-9, level: '3'}
-  - {type: 其他, offset: 1115, content: 慧淳圓智禪師, id: KR6v0516_GA_3b-mulu-10, level: '3'}
-  - {type: 其他, offset: 1225, content: 大慧宗杲禪師, id: KR6v0516_GA_3b-mulu-11, level: '3'}
-  - {type: 其他, offset: 2472, content: 無菴法全禪師, id: KR6v0516_GA_3b-mulu-12, level: '3'}
-  - {type: 其他, offset: 2582, content: 瞎堂慧遠禪師, id: KR6v0516_GA_3b-mulu-13, level: '3'}
-  - {type: 其他, offset: 3105, content: 覺阿侍者, id: KR6v0516_GA_3b-mulu-14, level: '3'}
-  - {type: 其他, offset: 3195, content: 濟顛祖師, id: KR6v0516_GA_3b-mulu-15, level: '3'}
-  - {type: 其他, offset: 3278, content: 懶菴道樞禪師, id: KR6v0516_GA_3b-mulu-16, level: '3'}
-  - {type: 其他, offset: 3429, content: 最菴道印禪師, id: KR6v0516_GA_3b-mulu-17, level: '3'}
-  - {type: 其他, offset: 3632, content: 伊菴有權禪師, id: KR6v0516_GA_3b-mulu-18, level: '3'}
-  - {type: 其他, offset: 3772, content: 佛照德光禪師, id: KR6v0516_GA_3b-mulu-19, level: '3'}
-  - {type: 其他, offset: 3929, content: 誰菴了演禪師, id: KR6v0516_GA_3b-mulu-20, level: '3'}
-  - {type: 其他, offset: 3992, content: 密菴咸杰禪師, id: KR6v0516_GA_3b-mulu-21, level: '3'}
-  - {type: 其他, offset: 4155, content: 鐵牛宗印禪師, id: KR6v0516_GA_3b-mulu-22, level: '3'}
-  - {type: 其他, offset: 4270, content: 藴衷禪師, id: KR6v0516_GA_3b-mulu-23, level: '3'}
-  - {type: 其他, offset: 4282, content: 松源崇岳禪師, id: KR6v0516_GA_3b-mulu-24, level: '3'}
-  - {type: 其他, offset: 4620, content: 破菴祖先禪師, id: KR6v0516_GA_3b-mulu-25, level: '3'}
-  - {type: 其他, offset: 4669, content: 無用淨全禪師, id: KR6v0516_GA_3b-mulu-26, level: '3'}
-  - {type: 其他, offset: 4800, content: 敬叟居簡禪師, id: KR6v0516_GA_3b-mulu-27, level: '3'}
-  - {type: 其他, offset: 5006, content: 涵澤禪師, id: KR6v0516_GA_3b-mulu-28, level: '3'}
-  - {type: 其他, offset: 5051, content: 笑翁妙堪禪師, id: KR6v0516_GA_3b-mulu-29, level: '3'}
-  - {type: 其他, offset: 5179, content: 石鼓希夷禪師, id: KR6v0516_GA_3b-mulu-30, level: '3'}
-  - {type: 其他, offset: 5185, content: 概述, id: KR6v0516_GA_3b-mulu-31, level: '4'}
-  - {type: 其他, offset: 5205, content: 牧牛十頌, id: KR6v0516_GA_3b-mulu-32, level: '4'}
-  - {type: 其他, offset: 5205, content: 概述, id: KR6v0516_GA_3b-mulu-33, level: '5'}
-  - {type: 其他, offset: 5232, content: 一、尋牛, id: KR6v0516_GA_3b-mulu-34, level: '5'}
-  - {type: 其他, offset: 5263, content: 二、見跡, id: KR6v0516_GA_3b-mulu-35, level: '5'}
-  - {type: 其他, offset: 5294, content: 三、見牛, id: KR6v0516_GA_3b-mulu-36, level: '5'}
-  - {type: 其他, offset: 5325, content: 四、得牛, id: KR6v0516_GA_3b-mulu-37, level: '5'}
-  - {type: 其他, offset: 5356, content: 五、放牛, id: KR6v0516_GA_3b-mulu-38, level: '5'}
-  - {type: 其他, offset: 5387, content: 六、騎牛還家, id: KR6v0516_GA_3b-mulu-39, level: '5'}
-  - {type: 其他, offset: 5420, content: 七、忘牛存人, id: KR6v0516_GA_3b-mulu-40, level: '5'}
-  - {type: 其他, offset: 5453, content: 八、人牛俱忘, id: KR6v0516_GA_3b-mulu-41, level: '5'}
-  - {type: 其他, offset: 5486, content: 九、返本過源, id: KR6v0516_GA_3b-mulu-42, level: '5'}
-  - {type: 其他, offset: 5519, content: 十、入鄽垂手, id: KR6v0516_GA_3b-mulu-43, level: '5'}
-  - {type: 其他, offset: 5552, content: 原肇禪師, id: KR6v0516_GA_3b-mulu-44, level: '3'}
-  - {type: 其他, offset: 5620, content: 無準師範禪師, id: KR6v0516_GA_3b-mulu-45, level: '3'}
-  - {type: 其他, offset: 5713, content: 石田法薰禪師, id: KR6v0516_GA_3b-mulu-46, level: '3'}
-  - {type: 其他, offset: 5879, content: 癡絕道冲禪師, id: KR6v0516_GA_3b-mulu-47, level: '3'}
-  - {type: 其他, offset: 6229, content: 妙峰之善禪師, id: KR6v0516_GA_3b-mulu-48, level: '3'}
-  - {type: 其他, offset: 6559, content: 高原祖泉禪師, id: KR6v0516_GA_3b-mulu-49, level: '3'}
-  - {type: 其他, offset: 6667, content: 笑菴了悟禪師, id: KR6v0516_GA_3b-mulu-50, level: '3'}
-  - {type: 其他, offset: 6747, content: 虛舟普度禪師, id: KR6v0516_GA_3b-mulu-51, level: '3'}
-  - {type: 其他, offset: 7052, content: 東谷光禪師, id: KR6v0516_GA_3b-mulu-52, level: '3'}
-  - {type: 其他, offset: 7069, content: 泰禪師, id: KR6v0516_GA_3b-mulu-53, level: '3'}
-  - {type: 其他, offset: 7085, content: 退耕寧禪師, id: KR6v0516_GA_3b-mulu-54, level: '3'}
-  - {type: 其他, offset: 7223, content: 元, id: KR6v0516_GA_3b-mulu-55, level: '2'}
-  - {type: 其他, offset: 7223, content: 大川普濟禪師, id: KR6v0516_GA_3b-mulu-56, level: '3'}
-  - {type: 其他, offset: 7338, content: 虎巖淨伏禪師, id: KR6v0516_GA_3b-mulu-57, level: '3'}
-  - {type: 其他, offset: 7379, content: 如因禪師, id: KR6v0516_GA_3b-mulu-58, level: '3'}
-  - {type: 其他, offset: 7390, content: 悅堂祖誾禪師, id: KR6v0516_GA_3b-mulu-59, level: '3'}
-  - {type: 其他, offset: 7576, content: 玉山德珍禪師, id: KR6v0516_GA_3b-mulu-60, level: '3'}
-  - {type: 其他, offset: 7639, content: 正傳禪師, id: KR6v0516_GA_3b-mulu-61, level: '3'}
-  - {type: 其他, offset: 7675, content: 元叟行端禪師, id: KR6v0516_GA_3b-mulu-62, level: '3'}
-  - {type: 其他, offset: 7899, content: 獨孤淳朋禪師, id: KR6v0516_GA_3b-mulu-63, level: '3'}
-  - {type: 其他, offset: 8035, content: 圓通竹田禪師, id: KR6v0516_GA_3b-mulu-64, level: '3'}
-  - {type: 其他, offset: 8072, content: 東嶼禪師, id: KR6v0516_GA_3b-mulu-65, level: '3'}
-  - {type: 其他, offset: 8099, content: 照菴慧炬律師, id: KR6v0516_GA_3b-mulu-66, level: '3'}
-  - {type: 其他, offset: 8185, content: 慧眼可光禪師, id: KR6v0516_GA_3b-mulu-67, level: '3'}
-  - {type: 其他, offset: 8222, content: 竹泉法林禪師, id: KR6v0516_GA_3b-mulu-68, level: '3'}
-  - {type: 其他, offset: 8527, content: 見心來復禪師, id: KR6v0516_GA_3b-mulu-69, level: '3'}
-  - {type: 其他, offset: 8650, content: 明, id: KR6v0516_GA_3b-mulu-70, level: '2'}
-  - {type: 其他, offset: 8650, content: 天鏡原瀞禪師, id: KR6v0516_GA_3b-mulu-71, level: '3'}
-  - {type: 其他, offset: 8931, content: 古鼎祖銘禪師, id: KR6v0516_GA_3b-mulu-72, level: '3'}
-  - {type: 其他, offset: 9070, content: 慧明性原禪師, id: KR6v0516_GA_3b-mulu-73, level: '3'}
-  - {type: 其他, offset: 9213, content: 酉菴曇噩禪師, id: KR6v0516_GA_3b-mulu-74, level: '3'}
-  - {type: 其他, offset: 9278, content: 空叟忻悟禪師, id: KR6v0516_GA_3b-mulu-75, level: '3'}
-  - {type: 其他, offset: 9362, content: 用貞輔良禪師, id: KR6v0516_GA_3b-mulu-76, level: '3'}
-  - {type: 其他, offset: 9436, content: 無文本褧禪師, id: KR6v0516_GA_3b-mulu-77, level: '3'}
-  - {type: 其他, offset: 9535, content: 行中守仁禪師, id: KR6v0516_GA_3b-mulu-78, level: '3'}
-  - {type: 其他, offset: 9676, content: 可純禪師, id: KR6v0516_GA_3b-mulu-79, level: '3'}
-  - {type: 其他, offset: 9731, content: 無杰善才禪師, id: KR6v0516_GA_3b-mulu-80, level: '3'}
-  - {type: 其他, offset: 9784, content: 思擴性空禪師, id: KR6v0516_GA_3b-mulu-81, level: '3'}
-  - {type: 其他, offset: 9844, content: 伐石良玠禪師, id: KR6v0516_GA_3b-mulu-82, level: '3'}
-  - {type: 其他, offset: 9891, content: 慎菴祥禪師, id: KR6v0516_GA_3b-mulu-83, level: '3'}
-  - {type: 其他, offset: 9960, content: 前溪德明禪師, id: KR6v0516_GA_3b-mulu-84, level: '3'}
-  - {type: 其他, offset: 10146, content: 易菴如通禪師, id: KR6v0516_GA_3b-mulu-85, level: '3'}
-  - {type: 其他, offset: 10290, content: 具德弘禮禪師, id: KR6v0516_GA_3b-mulu-86, level: '3'}
-  - {type: 其他, offset: 10467, content: 清, id: KR6v0516_GA_3b-mulu-87, level: '2'}
-  - {type: 其他, offset: 10467, content: 晦山戒顯禪師, id: KR6v0516_GA_3b-mulu-88, level: '3'}
-  - {type: 其他, offset: 10619, content: 五嶽濟玹禪師, id: KR6v0516_GA_3b-mulu-89, level: '3'}
+  - {type: 'cbeta:mulu', offset: 0, content: 禪祖下, id: KR6v0516_GA_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4, content: 北宋, id: KR6v0516_GA_3b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4, content: 明教契嵩禪師, id: KR6v0516_GA_3b-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 219, content: 玄本禪師, id: KR6v0516_GA_3b-mulu-4, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 297, content: 雪竇重顯禪師, id: KR6v0516_GA_3b-mulu-5, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 631, content: 本然清覺宗師, id: KR6v0516_GA_3b-mulu-6, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 725, content: 寂室慧光禪師, id: KR6v0516_GA_3b-mulu-7, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 821, content: 南宋, id: KR6v0516_GA_3b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 821, content: 佛智端裕禪師, id: KR6v0516_GA_3b-mulu-9, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1115, content: 慧淳圓智禪師, id: KR6v0516_GA_3b-mulu-10, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1225, content: 大慧宗杲禪師, id: KR6v0516_GA_3b-mulu-11, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2472, content: 無菴法全禪師, id: KR6v0516_GA_3b-mulu-12, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2582, content: 瞎堂慧遠禪師, id: KR6v0516_GA_3b-mulu-13, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3105, content: 覺阿侍者, id: KR6v0516_GA_3b-mulu-14, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3195, content: 濟顛祖師, id: KR6v0516_GA_3b-mulu-15, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3278, content: 懶菴道樞禪師, id: KR6v0516_GA_3b-mulu-16, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3429, content: 最菴道印禪師, id: KR6v0516_GA_3b-mulu-17, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3632, content: 伊菴有權禪師, id: KR6v0516_GA_3b-mulu-18, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3772, content: 佛照德光禪師, id: KR6v0516_GA_3b-mulu-19, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3929, content: 誰菴了演禪師, id: KR6v0516_GA_3b-mulu-20, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3992, content: 密菴咸杰禪師, id: KR6v0516_GA_3b-mulu-21, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4155, content: 鐵牛宗印禪師, id: KR6v0516_GA_3b-mulu-22, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4270, content: 藴衷禪師, id: KR6v0516_GA_3b-mulu-23, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4282, content: 松源崇岳禪師, id: KR6v0516_GA_3b-mulu-24, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4620, content: 破菴祖先禪師, id: KR6v0516_GA_3b-mulu-25, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4669, content: 無用淨全禪師, id: KR6v0516_GA_3b-mulu-26, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4800, content: 敬叟居簡禪師, id: KR6v0516_GA_3b-mulu-27, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5006, content: 涵澤禪師, id: KR6v0516_GA_3b-mulu-28, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5051, content: 笑翁妙堪禪師, id: KR6v0516_GA_3b-mulu-29, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5179, content: 石鼓希夷禪師, id: KR6v0516_GA_3b-mulu-30, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5185, content: 概述, id: KR6v0516_GA_3b-mulu-31, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5205, content: 牧牛十頌, id: KR6v0516_GA_3b-mulu-32, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5205, content: 概述, id: KR6v0516_GA_3b-mulu-33, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5232, content: 一、尋牛, id: KR6v0516_GA_3b-mulu-34, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5263, content: 二、見跡, id: KR6v0516_GA_3b-mulu-35, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5294, content: 三、見牛, id: KR6v0516_GA_3b-mulu-36, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5325, content: 四、得牛, id: KR6v0516_GA_3b-mulu-37, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5356, content: 五、放牛, id: KR6v0516_GA_3b-mulu-38, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5387, content: 六、騎牛還家, id: KR6v0516_GA_3b-mulu-39, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5420, content: 七、忘牛存人, id: KR6v0516_GA_3b-mulu-40, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5453, content: 八、人牛俱忘, id: KR6v0516_GA_3b-mulu-41, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5486, content: 九、返本過源, id: KR6v0516_GA_3b-mulu-42, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5519, content: 十、入鄽垂手, id: KR6v0516_GA_3b-mulu-43, level: '5', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5552, content: 原肇禪師, id: KR6v0516_GA_3b-mulu-44, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5620, content: 無準師範禪師, id: KR6v0516_GA_3b-mulu-45, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5713, content: 石田法薰禪師, id: KR6v0516_GA_3b-mulu-46, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5879, content: 癡絕道冲禪師, id: KR6v0516_GA_3b-mulu-47, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6229, content: 妙峰之善禪師, id: KR6v0516_GA_3b-mulu-48, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6559, content: 高原祖泉禪師, id: KR6v0516_GA_3b-mulu-49, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6667, content: 笑菴了悟禪師, id: KR6v0516_GA_3b-mulu-50, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6747, content: 虛舟普度禪師, id: KR6v0516_GA_3b-mulu-51, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7052, content: 東谷光禪師, id: KR6v0516_GA_3b-mulu-52, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7069, content: 泰禪師, id: KR6v0516_GA_3b-mulu-53, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7085, content: 退耕寧禪師, id: KR6v0516_GA_3b-mulu-54, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7223, content: 元, id: KR6v0516_GA_3b-mulu-55, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7223, content: 大川普濟禪師, id: KR6v0516_GA_3b-mulu-56, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7338, content: 虎巖淨伏禪師, id: KR6v0516_GA_3b-mulu-57, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7379, content: 如因禪師, id: KR6v0516_GA_3b-mulu-58, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7390, content: 悅堂祖誾禪師, id: KR6v0516_GA_3b-mulu-59, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7576, content: 玉山德珍禪師, id: KR6v0516_GA_3b-mulu-60, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7639, content: 正傳禪師, id: KR6v0516_GA_3b-mulu-61, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7675, content: 元叟行端禪師, id: KR6v0516_GA_3b-mulu-62, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7899, content: 獨孤淳朋禪師, id: KR6v0516_GA_3b-mulu-63, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8035, content: 圓通竹田禪師, id: KR6v0516_GA_3b-mulu-64, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8072, content: 東嶼禪師, id: KR6v0516_GA_3b-mulu-65, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8099, content: 照菴慧炬律師, id: KR6v0516_GA_3b-mulu-66, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8185, content: 慧眼可光禪師, id: KR6v0516_GA_3b-mulu-67, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8222, content: 竹泉法林禪師, id: KR6v0516_GA_3b-mulu-68, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8527, content: 見心來復禪師, id: KR6v0516_GA_3b-mulu-69, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8650, content: 明, id: KR6v0516_GA_3b-mulu-70, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8650, content: 天鏡原瀞禪師, id: KR6v0516_GA_3b-mulu-71, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8931, content: 古鼎祖銘禪師, id: KR6v0516_GA_3b-mulu-72, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9070, content: 慧明性原禪師, id: KR6v0516_GA_3b-mulu-73, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9213, content: 酉菴曇噩禪師, id: KR6v0516_GA_3b-mulu-74, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9278, content: 空叟忻悟禪師, id: KR6v0516_GA_3b-mulu-75, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9362, content: 用貞輔良禪師, id: KR6v0516_GA_3b-mulu-76, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9436, content: 無文本褧禪師, id: KR6v0516_GA_3b-mulu-77, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9535, content: 行中守仁禪師, id: KR6v0516_GA_3b-mulu-78, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9676, content: 可純禪師, id: KR6v0516_GA_3b-mulu-79, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9731, content: 無杰善才禪師, id: KR6v0516_GA_3b-mulu-80, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9784, content: 思擴性空禪師, id: KR6v0516_GA_3b-mulu-81, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9844, content: 伐石良玠禪師, id: KR6v0516_GA_3b-mulu-82, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9891, content: 慎菴祥禪師, id: KR6v0516_GA_3b-mulu-83, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9960, content: 前溪德明禪師, id: KR6v0516_GA_3b-mulu-84, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10146, content: 易菴如通禪師, id: KR6v0516_GA_3b-mulu-85, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10290, content: 具德弘禮禪師, id: KR6v0516_GA_3b-mulu-86, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10467, content: 清, id: KR6v0516_GA_3b-mulu-87, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10467, content: 晦山戒顯禪師, id: KR6v0516_GA_3b-mulu-88, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10619, content: 五嶽濟玹禪師, id: KR6v0516_GA_3b-mulu-89, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10854, content: 武林靈隱寺誌卷之三下終, id: KR6v0516_GA_3b-juan-end, juan_n: 3b, jhead: 武林靈隱寺誌卷之三下終}
 metadata:
   title: 武林靈隱寺志
@@ -106,4 +106,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/GA/GA023/GA023n0021.xml
     old_id: GA023n0021
-hash: sha256:a715629f6f1fc68681819f56b6fec44e72b001e9daf2408040562e752fbd57d1
+hash: sha256:147c705550922bd0fb04bd81be862451af390d52d5910e4a56ea99a0628335ec

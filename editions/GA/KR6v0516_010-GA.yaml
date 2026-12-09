@@ -8,47 +8,47 @@ body:
   hash: sha256:45ec21595c3897f247c516fdd55d58976ae412b8101c8777d4fef45df847d448
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 武林靈隱寺誌卷之六下, id: KR6v0516_GA_6b-juan-start, juan_n: 6b, jhead: 武林靈隱寺誌卷之六下}
-  - {type: 其他, offset: 0, content: 藝文中, id: KR6v0516_GA_6b-mulu-1, level: '1'}
-  - {type: 其他, offset: 0, content: 記, id: KR6v0516_GA_6b-mulu-2, level: '2'}
-  - {type: 其他, offset: 1, content: 明教大師行業記, id: KR6v0516_GA_6b-mulu-3, level: '3'}
-  - {type: 其他, offset: 971, content: 本寺住山慎菴詳禪師行業記, id: KR6v0516_GA_6b-mulu-4, level: '3'}
-  - {type: 其他, offset: 1431, content: 無新老人行業記, id: KR6v0516_GA_6b-mulu-5, level: '3'}
-  - {type: 其他, offset: 2114, content: 月用大師行業記, id: KR6v0516_GA_6b-mulu-6, level: '3'}
-  - {type: 序, offset: 2725, content: 序, id: KR6v0516_GA_6b-mulu-7, level: '2'}
-  - {type: 序, offset: 2726, content: 《護法論》序, id: KR6v0516_GA_6b-mulu-8, level: '3'}
-  - {type: 序, offset: 3587, content: 《傳法正宗記》序, id: KR6v0516_GA_6b-mulu-9, level: '3'}
-  - {type: 序, offset: 4245, content: 復公文集序, id: KR6v0516_GA_6b-mulu-10, level: '3'}
-  - {type: 序, offset: 4492, content: 復公《三會語錄》序, id: KR6v0516_GA_6b-mulu-11, level: '3'}
-  - {type: 其他, offset: 5305, content: 志, id: KR6v0516_GA_6b-mulu-12, level: '2'}
-  - {type: 其他, offset: 5306, content: 武林山志, id: KR6v0516_GA_6b-mulu-13, level: '3'}
-  - {type: 其他, offset: 6882, content: 表, id: KR6v0516_GA_6b-mulu-14, level: '2'}
-  - {type: 其他, offset: 6883, content: 謝還九里松表, id: KR6v0516_GA_6b-mulu-15, level: '3'}
-  - {type: 其他, offset: 7185, content: 書, id: KR6v0516_GA_6b-mulu-16, level: '2'}
-  - {type: 其他, offset: 7186, content: 與拙菴書, id: KR6v0516_GA_6b-mulu-17, level: '3'}
-  - {type: 其他, offset: 7338, content: 疏, id: KR6v0516_GA_6b-mulu-18, level: '2'}
-  - {type: 其他, offset: 7339, content: 金陵諸山送圓通竹田和尚住靈隱疏, id: KR6v0516_GA_6b-mulu-19, level: '3'}
-  - {type: 其他, offset: 7553, content: 紹興天章吳郡諸山疏, id: KR6v0516_GA_6b-mulu-20, level: '3'}
-  - {type: 其他, offset: 7712, content: 宣政院送東嶼和尚住靈隱疏, id: KR6v0516_GA_6b-mulu-21, level: '3'}
-  - {type: 其他, offset: 7849, content: 化砌靈竺大路疏, id: KR6v0516_GA_6b-mulu-22, level: '3'}
-  - {type: 其他, offset: 7936, content: 贊, id: KR6v0516_GA_6b-mulu-23, level: '2'}
-  - {type: 其他, offset: 7937, content: 良禪師像贊, id: KR6v0516_GA_6b-mulu-24, level: '3'}
-  - {type: 其他, offset: 8038, content: 蒲禪師像贊, id: KR6v0516_GA_6b-mulu-25, level: '3'}
-  - {type: 其他, offset: 8576, content: 言, id: KR6v0516_GA_6b-mulu-26, level: '2'}
-  - {type: 其他, offset: 8577, content: 代石言, id: KR6v0516_GA_6b-mulu-27, level: '3'}
-  - {type: 其他, offset: 9433, content: 論, id: KR6v0516_GA_6b-mulu-28, level: '2'}
-  - {type: 其他, offset: 9434, content: 飛來峰不從巫山來論, id: KR6v0516_GA_6b-mulu-29, level: '3'}
-  - {type: 其他, offset: 9667, content: 靈隱號景德論, id: KR6v0516_GA_6b-mulu-30, level: '3'}
-  - {type: 其他, offset: 9851, content: 治潮皆靈隱僧論, id: KR6v0516_GA_6b-mulu-31, level: '3'}
-  - {type: 其他, offset: 10093, content: 靈隱不宜為第二山論, id: KR6v0516_GA_6b-mulu-32, level: '3'}
-  - {type: 其他, offset: 10236, content: 靈隱遍五宗論, id: KR6v0516_GA_6b-mulu-33, level: '3'}
-  - {type: 其他, offset: 10411, content: 蓮華石品論, id: KR6v0516_GA_6b-mulu-34, level: '3'}
-  - {type: 其他, offset: 10692, content: 塔銘, id: KR6v0516_GA_6b-mulu-35, level: '2'}
-  - {type: 其他, offset: 10694, content: 慧理大師塔銘, id: KR6v0516_GA_6b-mulu-36, level: '3'}
-  - {type: 其他, offset: 10939, content: 普慈大師石塔碑銘, id: KR6v0516_GA_6b-mulu-37, level: '3'}
-  - {type: 其他, offset: 11358, content: 輔良大師石塔碑銘, id: KR6v0516_GA_6b-mulu-38, level: '3'}
-  - {type: 其他, offset: 12113, content: 性原明禪師塔銘, id: KR6v0516_GA_6b-mulu-39, level: '3'}
-  - {type: 其他, offset: 12927, content: 無文大師石塔碑銘, id: KR6v0516_GA_6b-mulu-40, level: '3'}
-  - {type: 其他, offset: 13483, content: 圓慈正濟空叟悟禪師塔銘, id: KR6v0516_GA_6b-mulu-41, level: '3'}
+  - {type: 'cbeta:mulu', offset: 0, content: 藝文中, id: KR6v0516_GA_6b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 0, content: 記, id: KR6v0516_GA_6b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1, content: 明教大師行業記, id: KR6v0516_GA_6b-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 971, content: 本寺住山慎菴詳禪師行業記, id: KR6v0516_GA_6b-mulu-4, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1431, content: 無新老人行業記, id: KR6v0516_GA_6b-mulu-5, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2114, content: 月用大師行業記, id: KR6v0516_GA_6b-mulu-6, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2725, content: 序, id: KR6v0516_GA_6b-mulu-7, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2726, content: 《護法論》序, id: KR6v0516_GA_6b-mulu-8, level: '3', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3587, content: 《傳法正宗記》序, id: KR6v0516_GA_6b-mulu-9, level: '3', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4245, content: 復公文集序, id: KR6v0516_GA_6b-mulu-10, level: '3', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4492, content: 復公《三會語錄》序, id: KR6v0516_GA_6b-mulu-11, level: '3', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5305, content: 志, id: KR6v0516_GA_6b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5306, content: 武林山志, id: KR6v0516_GA_6b-mulu-13, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6882, content: 表, id: KR6v0516_GA_6b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6883, content: 謝還九里松表, id: KR6v0516_GA_6b-mulu-15, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7185, content: 書, id: KR6v0516_GA_6b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7186, content: 與拙菴書, id: KR6v0516_GA_6b-mulu-17, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7338, content: 疏, id: KR6v0516_GA_6b-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7339, content: 金陵諸山送圓通竹田和尚住靈隱疏, id: KR6v0516_GA_6b-mulu-19, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7553, content: 紹興天章吳郡諸山疏, id: KR6v0516_GA_6b-mulu-20, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7712, content: 宣政院送東嶼和尚住靈隱疏, id: KR6v0516_GA_6b-mulu-21, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7849, content: 化砌靈竺大路疏, id: KR6v0516_GA_6b-mulu-22, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7936, content: 贊, id: KR6v0516_GA_6b-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7937, content: 良禪師像贊, id: KR6v0516_GA_6b-mulu-24, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8038, content: 蒲禪師像贊, id: KR6v0516_GA_6b-mulu-25, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8576, content: 言, id: KR6v0516_GA_6b-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8577, content: 代石言, id: KR6v0516_GA_6b-mulu-27, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9433, content: 論, id: KR6v0516_GA_6b-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9434, content: 飛來峰不從巫山來論, id: KR6v0516_GA_6b-mulu-29, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9667, content: 靈隱號景德論, id: KR6v0516_GA_6b-mulu-30, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9851, content: 治潮皆靈隱僧論, id: KR6v0516_GA_6b-mulu-31, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10093, content: 靈隱不宜為第二山論, id: KR6v0516_GA_6b-mulu-32, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10236, content: 靈隱遍五宗論, id: KR6v0516_GA_6b-mulu-33, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10411, content: 蓮華石品論, id: KR6v0516_GA_6b-mulu-34, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10692, content: 塔銘, id: KR6v0516_GA_6b-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10694, content: 慧理大師塔銘, id: KR6v0516_GA_6b-mulu-36, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10939, content: 普慈大師石塔碑銘, id: KR6v0516_GA_6b-mulu-37, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11358, content: 輔良大師石塔碑銘, id: KR6v0516_GA_6b-mulu-38, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12113, content: 性原明禪師塔銘, id: KR6v0516_GA_6b-mulu-39, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12927, content: 無文大師石塔碑銘, id: KR6v0516_GA_6b-mulu-40, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13483, content: 圓慈正濟空叟悟禪師塔銘, id: KR6v0516_GA_6b-mulu-41, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13978, content: 靈隱寺誌卷六下終, id: KR6v0516_GA_6b-juan-end, juan_n: 6b, jhead: 靈隱寺誌卷六下終}
 metadata:
   title: 武林靈隱寺志
@@ -58,4 +58,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/GA/GA023/GA023n0021.xml
     old_id: GA023n0021
-hash: sha256:14ec22f7214873f4cc6ac4b9a790cacd56980095db026d1eaaab40d858794c8f
+hash: sha256:de65a1277259282a8b8101a6daae172ebf530c8149ed3c5247691faca88ec5e2

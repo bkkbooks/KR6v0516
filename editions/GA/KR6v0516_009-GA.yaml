@@ -8,22 +8,22 @@ body:
   hash: sha256:ee73436c6a3e4c7c59e2853d78952796a6a5bac1b19f7d70bbbf5ac29fdea48e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 武林靈隱寺誌卷之六上, id: KR6v0516_GA_6a-juan-start, juan_n: 6a, jhead: 武林靈隱寺誌卷之六上}
-  - {type: 其他, offset: 0, content: 藝文上, id: KR6v0516_GA_6a-mulu-1, level: '1'}
-  - {type: 其他, offset: 2, content: 概述, id: KR6v0516_GA_6a-mulu-2, level: '2'}
-  - {type: 其他, offset: 176, content: 碑記, id: KR6v0516_GA_6a-mulu-3, level: '2'}
-  - {type: 其他, offset: 178, content: 靈隱寺碑記, id: KR6v0516_GA_6a-mulu-4, level: '3'}
-  - {type: 其他, offset: 1017, content: 冷泉亭記, id: KR6v0516_GA_6a-mulu-5, level: '3'}
-  - {type: 其他, offset: 1303, content: 北高峰記, id: KR6v0516_GA_6a-mulu-6, level: '3'}
-  - {type: 其他, offset: 1663, content: 遊西山記, id: KR6v0516_GA_6a-mulu-7, level: '3'}
-  - {type: 其他, offset: 2059, content: 湖山勝概記, id: KR6v0516_GA_6a-mulu-8, level: '3'}
-  - {type: 其他, offset: 2365, content: 遊西湖記, id: KR6v0516_GA_6a-mulu-9, level: '3'}
-  - {type: 其他, offset: 2629, content: 新廣冷泉亭記, id: KR6v0516_GA_6a-mulu-10, level: '3'}
-  - {type: 其他, offset: 3134, content: 惠力寺記, id: KR6v0516_GA_6a-mulu-11, level: '3'}
-  - {type: 其他, offset: 3204, content: 古澗窪泉記, id: KR6v0516_GA_6a-mulu-12, level: '3'}
-  - {type: 其他, offset: 3319, content: 岣嶁山房記, id: KR6v0516_GA_6a-mulu-13, level: '3'}
-  - {type: 其他, offset: 3488, content: 玉兔塜記, id: KR6v0516_GA_6a-mulu-14, level: '3'}
-  - {type: 其他, offset: 3784, content: 永明智覺禪師行業記, id: KR6v0516_GA_6a-mulu-15, level: '3'}
-  - {type: 其他, offset: 5838, content: 錢塘邑侯譙明張公免靈隱役功德碑記, id: KR6v0516_GA_6a-mulu-16, level: '3'}
+  - {type: 'cbeta:mulu', offset: 0, content: 藝文上, id: KR6v0516_GA_6a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2, content: 概述, id: KR6v0516_GA_6a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 176, content: 碑記, id: KR6v0516_GA_6a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 178, content: 靈隱寺碑記, id: KR6v0516_GA_6a-mulu-4, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1017, content: 冷泉亭記, id: KR6v0516_GA_6a-mulu-5, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1303, content: 北高峰記, id: KR6v0516_GA_6a-mulu-6, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1663, content: 遊西山記, id: KR6v0516_GA_6a-mulu-7, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2059, content: 湖山勝概記, id: KR6v0516_GA_6a-mulu-8, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2365, content: 遊西湖記, id: KR6v0516_GA_6a-mulu-9, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2629, content: 新廣冷泉亭記, id: KR6v0516_GA_6a-mulu-10, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3134, content: 惠力寺記, id: KR6v0516_GA_6a-mulu-11, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3204, content: 古澗窪泉記, id: KR6v0516_GA_6a-mulu-12, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3319, content: 岣嶁山房記, id: KR6v0516_GA_6a-mulu-13, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3488, content: 玉兔塜記, id: KR6v0516_GA_6a-mulu-14, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3784, content: 永明智覺禪師行業記, id: KR6v0516_GA_6a-mulu-15, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5838, content: 錢塘邑侯譙明張公免靈隱役功德碑記, id: KR6v0516_GA_6a-mulu-16, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6696, content: 靈隱寺誌卷之六上終, id: KR6v0516_GA_6a-juan-end, juan_n: 6a, jhead: 靈隱寺誌卷之六上終}
 metadata:
   title: 武林靈隱寺志
@@ -33,4 +33,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/GA/GA023/GA023n0021.xml
     old_id: GA023n0021
-hash: sha256:340cd6bd38f7db8937d3b282b681cb1050111f514e7f7a878aee1d088c914809
+hash: sha256:89083af9eb0964f1da50048ceb044e3515fabeae5f2b1fee66e1479533c6ca59
